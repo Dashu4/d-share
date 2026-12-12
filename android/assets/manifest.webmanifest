@@ -1,0 +1,23 @@
+{
+  "name": "D share",
+  "short_name": "D share",
+  "description": "Fast, battery-friendly LAN file sharing between Android 6+ phones and PCs.",
+  "start_url": "/share/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#253ea8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "url_handlers": [
+    {
+      "origin": "*"
+    }
+  ]
+}

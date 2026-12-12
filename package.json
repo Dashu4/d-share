@@ -1,0 +1,14 @@
+{
+  "name": "d-share",
+  "version": "1.0.0",
+  "description": "D share — fast LAN file sharing between Android 6+ phones and PCs with QR codes, Quick Connect, and battery-optimized P2P.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
